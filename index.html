@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Developer Portfolio | Machine Learning Engineer</title>
+    <meta name="description"
+        content="Portfolio of an AI Developer & Machine Learning Engineer showcasing projects, skills.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="glass-panel">
+            <div class="logo">KELWIN MARIYARAJ<span class="highlight">.S</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <h1 class="pre-title">AN</h1>
+                <h1 class="glitch-text" data-text="AI Developer">AI Developer</h1>
+                <h2 class="subtitle">Machine Learning Engineer</h2>
+                <p>Turning data into insight, and ideas into intelligent reality.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View Information</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="glass-panel content-panel">
+                    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                    <div class="about-grid">
+                        <div class="about-text">
+                            <p>I am a passionate AI Developer and Machine Learning Engineer dedicated to solving complex
+                                problems with data-driven solutions.</p>
+                            <p>With a background in computer science and neural networks, I specialize in building
+                                scalable AI models, deploying them to production, and creating immersive digital
+                                experiences.</p>
+                            <div class="stats">
+                                <div class="stat-item">
+                                    <span class="number">Fresher</span>
+                                    <span class="label">Years Exp.</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="number">10+</span>
+                                    <span class="label">Projects</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="number">10+</span>
+                                    <span class="label">Models Deployed</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-visual">
+                            <!-- Profile Photo -->
+                            <div class="profile-photo-container">
+                                <img src="images/profilephoto.jpeg" alt="Profile Photo" class="profile-photo">
+                            </div>
+                            <h3 class="profile-name">Kelwin.S</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills">
+            <div class="container">
+                <h2 class="section-title">Technical <span class="highlight">Intelligence</span></h2>
+                <div class="skills-container glass-panel">
+                    <div class="skill-category">
+                        <h3>Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">SQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>ML Frameworks</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">PyTorch</span>
+                            <span class="skill-tag">Keras</span>
+                            <span class="skill-tag">Scikit-learn</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Tools & Cloud</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Kubernetes</span>
+                            <span class="skill-tag">AWS SageMaker</span>
+                            <span class="skill-tag">Git</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Areas of Focus</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Computer Vision</span>
+                            <span class="skill-tag">NLP</span>
+                            <span class="skill-tag">Reinforcement Learning</span>
+                            <span class="skill-tag">Generative AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <h2 class="section-title">Project <span class="highlight">Matrix</span></h2>
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="card-content">
+                            <h3>Neural Vision</h3>
+                            <p class="project-type">Computer Vision</p>
+                            <p class="description">Real-time object detection system optimized for edge devices.</p>
+                            <div class="tags">
+                                <span>YOLOv8</span>
+                                <span>OpenCV</span>
+                                <span>Python</span>
+                            </div>
+                            <div class="links">
+                                <a href="#" class="link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="card-content">
+                            <h3>Sentiment AI</h3>
+                            <p class="project-type">NLP / Transformer</p>
+                            <p class="description">Advanced sentiment analysis tool for social media monitoring.</p>
+                            <div class="tags">
+                                <span>BERT</span>
+                                <span>FastAPI</span>
+                                <span>React</span>
+                            </div>
+                            <div class="links">
+                                <a href="#" class="link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="project-card glass-panel" data-tilt>
+                        <div class="card-content">
+                            <h3>Predictive Finance</h3>
+                            <p class="project-type">Time Series Forecasting</p>
+                            <p class="description">Stock market prediction model using LSTM networks.</p>
+                            <div class="tags">
+                                <span>LSTM</span>
+                                <span>Pandas</span>
+                                <span>Plotly</span>
+                            </div>
+                            <div class="links">
+                                <a href="#" class="link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Demo Section -->
+        <section id="demo">
+            <div class="container">
+                <div class="glass-panel demo-panel">
+                    <h2 class="section-title">Live <span class="highlight">Simulation</span></h2>
+                    <div class="demo-interface">
+                        <div class="demo-controls">
+                            <h3>Sentiment Processor</h3>
+                            <textarea id="sentiment-input" placeholder="Type text to analyze sentiment..."></textarea>
+                            <button id="analyze-btn" class="btn btn-primary">Process Data</button>
+                        </div>
+                        <div class="demo-visualization">
+                            <div class="visualizer-circle" id="demo-orb"></div>
+                            <div class="output-data">
+                                <span>Sentiment: <strong id="sentiment-result">Neutral</strong></span>
+                                <span>Confidence: <strong id="confidence-result">0.0%</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <div class="container">
+                <h2 class="section-title">Career <span class="highlight">Timeline</span></h2>
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="date">2025</span>
+                            <h3>SIH2025 Participant</h3>
+                            <h4>Smart India Hackathon</h4>
+                            <p>Led a team to develop an innovative Healthcare Chatbot, focusing on accessible medical
+                                assistance.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="date">2026</span>
+                            <h3>Research Paper Presenter</h3>
+                            <h4>Academic Conference</h4>
+                            <p>Presented a research paper titled "AIML WITHOUT ALGORITHMS", exploring theoretical
+                                foundations of AI.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="date">2024 - Present</span>
+                            <h3>Undergraduate Student</h3>
+                            <h4>Computer Science & AI Engineering</h4>
+                            <p>Currently in 2nd year of B.sc, specializing in Artificial Intelligence and Machine
+                                Learning.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="glass-panel contact-panel">
+                    <h2 class="section-title">Establish <span class="highlight">Connection</span></h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Name</label>
+                            <div class="line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email</label>
+                            <div class="line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required></textarea>
+                            <label for="message">Message</label>
+                            <div class="line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Transmit Message</button>
+                    </form>
+                    <div class="social-links">
+                        <!-- REPLACE '#' WITH YOUR ACTUAL PROFILE URLS -->
+                        <a href="https://github.com/kelwinS-svg" target="_blank" class="social-icon"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/kelwin-mariyaraj-s-72166130a" target="_blank"
+                            class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; AI Developer Portfolio. All systems operational.</p>
+    </footer>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/three-scene.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
